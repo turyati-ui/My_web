@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Website Template Studio",
+  "description": "An interactive, professional design system and customizer for luxury hospitality, fine watches, architecture, and high fashion templates, featuring server-side AI copywriting and typography pairing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
